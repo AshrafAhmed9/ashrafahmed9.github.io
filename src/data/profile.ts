@@ -47,7 +47,7 @@ export const profile = {
     },
     {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/k-ashraf-ahmed-648107335/",
+      url: "https://www.linkedin.com/in/ashrafahmed9/",
       hidden: false,
     },
     {
